@@ -1,4 +1,4 @@
-﻿:root {
+:root {
   --bg: #241041;
   --bg-soft: #4a2f87;
   --card: rgba(53, 33, 98, 0.72);
@@ -736,18 +736,22 @@ body.menu-open .menu-toggle span:nth-child(3) {
   }
 
   .floating-contact {
-    left: 50%;
-    right: auto;
-    transform: translateX(-50%);
+    left: auto;
+    right: 12px;
+    transform: none;
     bottom: max(12px, env(safe-area-inset-bottom));
-    flex-direction: row;
+    flex-direction: column;
     gap: 0.45rem;
   }
 
   .floating-contact .btn {
-    min-width: 92px;
-    padding: 0.68rem 0.85rem;
-    font-size: 0.86rem;
+    min-width: 54px;
+    width: 54px;
+    height: 54px;
+    padding: 0;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    line-height: 1;
   }
 }
 
@@ -772,16 +776,10 @@ body.menu-open .menu-toggle span:nth-child(3) {
     min-height: 190px;
   }
 
-  .floating-contact {
-    width: calc(100% - 20px);
-    left: 10px;
-    transform: none;
-    justify-content: center;
-  }
-
   .floating-contact .btn {
-    flex: 1 1 0;
-    min-width: 0;
+    width: 52px;
+    height: 52px;
+    min-width: 52px;
   }
 }
 
